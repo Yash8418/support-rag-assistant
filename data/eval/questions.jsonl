@@ -1,0 +1,36 @@
+{"question": "How long does an invite link last before it expires?", "source": "01-getting-started.md#inviting-team-members"}
+{"question": "Do I need a credit card to start the free trial?", "source": "01-getting-started.md#creating-your-company-account"}
+{"question": "Where do I block out holidays so customers can't book them?", "source": "01-getting-started.md#setting-your-business-hours"}
+{"question": "What can a crew member see?", "source": "02-user-roles.md#the-three-roles"}
+{"question": "Who is allowed to change someone's role?", "source": "02-user-roles.md#changing-a-users-role"}
+{"question": "Do deactivated users still count toward our seat limit?", "source": "02-user-roles.md#removing-a-user"}
+{"question": "What information is required to create a booking?", "source": "03-booking-a-move.md#creating-a-booking"}
+{"question": "What percentage is the default deposit for online bookings?", "source": "03-booking-a-move.md#online-booking-for-customers"}
+{"question": "Will the customer get the deposit back if they cancel the day before the move?", "source": "03-booking-a-move.md#rescheduling-and-cancellations"}
+{"question": "How are long-distance moves priced?", "source": "04-estimates-and-quotes.md#how-estimates-are-calculated"}
+{"question": "How many days is a quote valid?", "source": "04-estimates-and-quotes.md#sending-a-quote"}
+{"question": "Can BoxRoute suggest a truck size?", "source": "04-estimates-and-quotes.md#inventory-based-quotes"}
+{"question": "What storage unit sizes are available?", "source": "05-storage-units.md#unit-sizes"}
+{"question": "Is the first month of storage prorated?", "source": "05-storage-units.md#storage-billing"}
+{"question": "How much notice does a customer need to give before leaving a storage unit?", "source": "05-storage-units.md#moving-out-of-a-unit"}
+{"question": "Can customers pay with e-transfer?", "source": "06-billing-and-invoices.md#accepted-payment-methods"}
+{"question": "What is the late fee on unpaid invoices?", "source": "06-billing-and-invoices.md#late-payments"}
+{"question": "A customer was charged twice, what should I do?", "source": "06-billing-and-invoices.md#refunds-and-double-charges"}
+{"question": "Where can I download our past subscription invoices?", "source": "06-billing-and-invoices.md#your-boxroute-subscription"}
+{"question": "Will I get a warning if I double-book a crew member?", "source": "07-crew-scheduling.md#assigning-crews-to-jobs"}
+{"question": "Who approves time-off requests?", "source": "07-crew-scheduling.md#crew-availability"}
+{"question": "When does the overtime alert trigger?", "source": "07-crew-scheduling.md#overtime-alerts"}
+{"question": "Which Android version does the mobile app need?", "source": "08-mobile-app.md#supported-devices"}
+{"question": "Does the app work without internet?", "source": "08-mobile-app.md#offline-mode"}
+{"question": "How often do paid invoices sync to QuickBooks?", "source": "09-integrations.md#quickbooks-online"}
+{"question": "Do changes in Google Calendar sync back into BoxRoute?", "source": "09-integrations.md#google-calendar"}
+{"question": "What is the API rate limit?", "source": "09-integrations.md#public-rest-api"}
+{"question": "How do I make two-factor authentication mandatory for everyone?", "source": "10-security-and-data.md#two-factor-authentication"}
+{"question": "How long is the password reset link valid?", "source": "10-security-and-data.md#resetting-a-password"}
+{"question": "How do I export all our jobs to CSV?", "source": "10-security-and-data.md#exporting-your-data"}
+{"question": "Jobs are not showing up on my crew's phone", "source": "11-troubleshooting.md#mobile-app-is-not-syncing"}
+{"question": "My customer says they never got the quote email", "source": "11-troubleshooting.md#customer-did-not-receive-an-email"}
+{"question": "What is the weather in Toronto tomorrow?", "source": null}
+{"question": "Who won the hockey game last night?", "source": null}
+{"question": "Can you recommend a good pizza place?", "source": null}
+{"question": "What is the capital of Australia?", "source": null}

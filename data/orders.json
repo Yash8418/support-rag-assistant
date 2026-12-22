@@ -1,0 +1,6 @@
+{
+  "BR-10421": {"customer": "A. Singh", "type": "move", "status": "scheduled", "move_date": "2027-01-14", "crew_size": 3, "balance_due": 0},
+  "BR-10422": {"customer": "M. Chen", "type": "move", "status": "completed", "move_date": "2026-12-02", "crew_size": 2, "balance_due": 380.0},
+  "BR-10437": {"customer": "J. Okafor", "type": "storage", "status": "active", "unit": "10x10", "balance_due": 145.0},
+  "BR-10450": {"customer": "L. Tremblay", "type": "move", "status": "cancelled", "move_date": "2026-12-20", "crew_size": 4, "balance_due": 0}
+}
